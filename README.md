@@ -2,9 +2,9 @@
 
 # Hi, I'm Alex 👋
 
-### Front-End/Full Stack Developer — React / Next.js on the front, Node / Express / Supabase underneath
+### Front-End/Full Stack Developer - React / Next.js on the front, Node / Express / Supabase underneath
 
-Building fast, accessible, production-grade web products from first pixel to deployed backend — clean architecture, no page builders, no shortcuts.
+Building fast, accessible, production-grade web products from first pixel to deployed backend - clean architecture, no page builders, no shortcuts.
 
 </div>
 
@@ -12,10 +12,10 @@ Building fast, accessible, production-grade web products from first pixel to dep
 
 ## 👨‍💻 About Me
 
-I design and build web products end to end — pixel-precise interfaces backed by real, working systems. React and Next.js are my daily tools on the frontend; on the backend I ship with Node.js, Express, and Supabase, and integrate Stripe when a product needs to handle real payments, not just look good.
+I design and build web products end to end - pixel-precise interfaces backed by real, working systems. React and Next.js are my daily tools on the frontend; on the backend I ship with Node.js, Express, and Supabase, and integrate Stripe when a product needs to handle real payments, not just look good.
 
 - 🎯 I care about performance, accessibility, and code that's still readable in a year
-- 🧱 Comfortable across the stack — from Figma handoff to deployed API
+- 🧱 Comfortable across the stack - from Figma handoff to deployed API
 - 🔍 Always refining how I structure state, data, and UI architecture
 
 <br/>
@@ -85,6 +85,6 @@ I design and build web products end to end — pixel-precise interfaces backed b
 
 ### 🤝 Open to interesting projects and collaboration
 
-If it involves clean code, thoughtful UI, and a system that actually works end to end — I'm in.
+If it involves clean code, thoughtful UI, and a system that actually works end to end - I'm in.
 
 </div>
