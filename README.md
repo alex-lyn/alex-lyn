@@ -2,7 +2,7 @@
 
 # Hi, I'm Alex 👋
 
-### Front-End/Full Stack Developer - React / Next.js on the front, Node / Express / Supabase underneath
+### Front-End/Full Stack Developer - React / Next.js on the front, Node / Supabase underneath
 
 Building fast, accessible, production-grade web products from first pixel to deployed backend - clean architecture, no page builders, no shortcuts.
 
